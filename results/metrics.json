@@ -1,0 +1,234 @@
+{
+  "dataset": {
+    "name": "PBMC 3k (10x Genomics), Scanpy-processed",
+    "cells": 2638,
+    "genes": 1838,
+    "classes": [
+      "B cells",
+      "CD14+ Monocytes",
+      "CD4 T cells",
+      "CD8 T cells",
+      "Dendritic cells",
+      "FCGR3A+ Monocytes",
+      "Megakaryocytes",
+      "NK cells"
+    ],
+    "test_fraction": 0.2
+  },
+  "seed0_test_scores": {
+    "xgboost": {
+      "accuracy": 0.9318181818181818,
+      "balanced_accuracy": 0.9086961123514563,
+      "macro_f1": 0.9269918776189776,
+      "weighted_f1": 0.9308790218654004
+    },
+    "logistic_regression": {
+      "accuracy": 0.9507575757575758,
+      "balanced_accuracy": 0.913017533558829,
+      "macro_f1": 0.9342829709985785,
+      "weighted_f1": 0.9496890851210018
+    },
+    "sklearn_hist_gb": {
+      "accuracy": 0.9299242424242424,
+      "balanced_accuracy": 0.9023087818231721,
+      "macro_f1": 0.9213272070780305,
+      "weighted_f1": 0.9289239636573882
+    }
+  },
+  "seed0_xgboost_best_params": {
+    "learning_rate": 0.1,
+    "max_depth": 4,
+    "n_estimators": 100
+  },
+  "seed0_xgboost_cv_macro_f1": 0.9087587940323859,
+  "n_seeds": 5,
+  "per_seed_test_scores": [
+    {
+      "xgboost": {
+        "accuracy": 0.9318181818181818,
+        "balanced_accuracy": 0.9086961123514563,
+        "macro_f1": 0.9269918776189776,
+        "weighted_f1": 0.9308790218654004
+      },
+      "logistic_regression": {
+        "accuracy": 0.9507575757575758,
+        "balanced_accuracy": 0.913017533558829,
+        "macro_f1": 0.9342829709985785,
+        "weighted_f1": 0.9496890851210018
+      },
+      "sklearn_hist_gb": {
+        "accuracy": 0.9299242424242424,
+        "balanced_accuracy": 0.9023087818231721,
+        "macro_f1": 0.9213272070780305,
+        "weighted_f1": 0.9289239636573882
+      }
+    },
+    {
+      "xgboost": {
+        "accuracy": 0.9450757575757576,
+        "balanced_accuracy": 0.9314130160149501,
+        "macro_f1": 0.9431100366648436,
+        "weighted_f1": 0.9441742990085014
+      },
+      "logistic_regression": {
+        "accuracy": 0.9318181818181818,
+        "balanced_accuracy": 0.9042689736509949,
+        "macro_f1": 0.9228827063304581,
+        "weighted_f1": 0.9299849076176244
+      },
+      "sklearn_hist_gb": {
+        "accuracy": 0.9488636363636364,
+        "balanced_accuracy": 0.9409660605975764,
+        "macro_f1": 0.9502481967557985,
+        "weighted_f1": 0.9474417381448956
+      }
+    },
+    {
+      "xgboost": {
+        "accuracy": 0.9412878787878788,
+        "balanced_accuracy": 0.8437279259083137,
+        "macro_f1": 0.8842430549371887,
+        "weighted_f1": 0.9403760989957288
+      },
+      "logistic_regression": {
+        "accuracy": 0.9412878787878788,
+        "balanced_accuracy": 0.8472986492893662,
+        "macro_f1": 0.8788194860212373,
+        "weighted_f1": 0.9404929201713635
+      },
+      "sklearn_hist_gb": {
+        "accuracy": 0.9356060606060606,
+        "balanced_accuracy": 0.8694212319468833,
+        "macro_f1": 0.900231604418866,
+        "weighted_f1": 0.9350928814339378
+      }
+    },
+    {
+      "xgboost": {
+        "accuracy": 0.9261363636363636,
+        "balanced_accuracy": 0.8057464516156981,
+        "macro_f1": 0.834888379876325,
+        "weighted_f1": 0.9245570995425523
+      },
+      "logistic_regression": {
+        "accuracy": 0.9393939393939394,
+        "balanced_accuracy": 0.8618093613810536,
+        "macro_f1": 0.8979087031536923,
+        "weighted_f1": 0.9385689439912547
+      },
+      "sklearn_hist_gb": {
+        "accuracy": 0.928030303030303,
+        "balanced_accuracy": 0.828602464618871,
+        "macro_f1": 0.8600714876313658,
+        "weighted_f1": 0.926439051852642
+      }
+    },
+    {
+      "xgboost": {
+        "accuracy": 0.9526515151515151,
+        "balanced_accuracy": 0.9325095810498685,
+        "macro_f1": 0.949884660677133,
+        "weighted_f1": 0.9517664506990168
+      },
+      "logistic_regression": {
+        "accuracy": 0.9526515151515151,
+        "balanced_accuracy": 0.9264535649856301,
+        "macro_f1": 0.946300263528443,
+        "weighted_f1": 0.9514365492231072
+      },
+      "sklearn_hist_gb": {
+        "accuracy": 0.946969696969697,
+        "balanced_accuracy": 0.9432466682234476,
+        "macro_f1": 0.9493903102988177,
+        "weighted_f1": 0.945619810178573
+      }
+    }
+  ],
+  "per_seed_xgboost_best_params": [
+    {
+      "learning_rate": 0.1,
+      "max_depth": 4,
+      "n_estimators": 100
+    },
+    {
+      "learning_rate": 0.3,
+      "max_depth": 2,
+      "n_estimators": 100
+    },
+    {
+      "learning_rate": 0.1,
+      "max_depth": 2,
+      "n_estimators": 300
+    },
+    {
+      "learning_rate": 0.3,
+      "max_depth": 2,
+      "n_estimators": 300
+    },
+    {
+      "learning_rate": 0.3,
+      "max_depth": 2,
+      "n_estimators": 300
+    }
+  ],
+  "summary_over_seeds": {
+    "xgboost": {
+      "accuracy": {
+        "mean": 0.9393939393939394,
+        "std": 0.010545008262935649
+      },
+      "balanced_accuracy": {
+        "mean": 0.8844186173880575,
+        "std": 0.05691145115514111
+      },
+      "macro_f1": {
+        "mean": 0.9078236019548935,
+        "std": 0.048107371432592985
+      },
+      "weighted_f1": {
+        "mean": 0.9383505940222399,
+        "std": 0.010771354383183274
+      }
+    },
+    "logistic_regression": {
+      "accuracy": {
+        "mean": 0.9431818181818181,
+        "std": 0.008575175320205903
+      },
+      "balanced_accuracy": {
+        "mean": 0.8905696165731747,
+        "std": 0.03420076023789738
+      },
+      "macro_f1": {
+        "mean": 0.9160388260064819,
+        "std": 0.027429102924045743
+      },
+      "weighted_f1": {
+        "mean": 0.9420344812248704,
+        "std": 0.0087545763227846
+      }
+    },
+    "sklearn_hist_gb": {
+      "accuracy": {
+        "mean": 0.9378787878787879,
+        "std": 0.009601357466391368
+      },
+      "balanced_accuracy": {
+        "mean": 0.89690904144199,
+        "std": 0.04883319029340974
+      },
+      "macro_f1": {
+        "mean": 0.9162537612365756,
+        "std": 0.0377244938974438
+      },
+      "weighted_f1": {
+        "mean": 0.9367034890534873,
+        "std": 0.009530012057935463
+      }
+    }
+  },
+  "library_versions": {
+    "xgboost": "3.4.1"
+  },
+  "runtime_seconds": 958.9
+}
